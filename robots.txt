@@ -15,4 +15,4 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: /sitemap.xml
+Sitemap: https://ferragemrodrigues.com.br/sitemap.xml
